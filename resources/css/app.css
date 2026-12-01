@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@plugin "flyonui";
+
+@plugin "flyonui/theme" {
+    name: "light";
+    default: true;
+    --color-primary: #00FFFF;
+    --color-primary-content: oklch(100% 0 0);
+    --color-secondary: oklch(51.1% 0.262 276.966);
+    --color-secondary-content: oklch(100% 0 0);
+    --color-accent: oklch(82.8% 0.189 84.429);
+    --color-accent-content: oklch(27.9% 0.077 45.635);
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+[x-cloak] {
+    display: none !important;
+}
